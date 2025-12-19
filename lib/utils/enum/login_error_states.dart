@@ -1,0 +1,4 @@
+enum LoginErrorStates {
+  invalidCredentials,
+  emailNotRegistered,
+}

@@ -1,6 +1,6 @@
-# money_circle
+# financial_familia
 
-A new Flutter project.
+Financial Familia is a mobile app designed to help users manage shared finances with family, friends, or trusted circles. It emphasizes trust, transparency, and accountability through a circle-based system, where users can track contributions, request funds, and maintain group financial health.
 
 ## Getting Started
 

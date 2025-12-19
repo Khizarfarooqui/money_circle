@@ -1,5 +1,5 @@
 name: money_circle
-description: "A new Flutter project."
+description: "Money Circle is a mobile app designed to help users manage shared finances with family, friends, or trusted circles. It emphasizes trust, transparency, and accountability through a circle-based system, where users can track contributions, request funds, and maintain group financial health."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -19,7 +19,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.5.3
+  sdk: ^3.6.0
 
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
@@ -35,10 +35,52 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
+  get: ^4.7.2
+  flutter_screenutil: ^5.9.3
+  flutter_svg: ^2.0.17
+  cached_network_image: ^3.4.1
+  dio: ^5.8.0+1
+  intl: ^0.20.2
+  connectivity_plus: ^6.1.3
+  flutter_dotenv: ^5.2.1
+  pinput: ^5.0.1
+  fluttertoast: ^8.2.12
+  auto_size_text_plus: ^3.0.2
+  intl_phone_field: ^3.2.0
+  image_picker: ^1.0.4
+  awesome_bottom_bar: ^1.2.4
+  intl_phone_number_input: ^0.7.5
+  currency_picker: ^2.0.21
+  dropdown_button2: ^2.3.9
+  pin_code_fields: ^8.0.1
+  google_sign_in: ^6.3.0
+  firebase_auth: ^5.5.4
+  sign_in_with_apple: ^7.0.1
+  loading_animation_widget:
+  firebase_messaging: ^15.2.10
+  toastification: ^3.0.3
+  get_storage: ^2.1.1
+  http_parser: ^4.1.2
+  flutter_stripe: ^11.5.0
+  mask_text_input_formatter: ^2.9.0
+  firebase_core: ^3.15.2
+  url_launcher: ^6.3.2
+  country_picker: ^2.0.27
+  phone_numbers_parser: ^9.0.3
+  socket_io_client: ^3.1.2
+  flutter_local_notifications: ^19.4.2
+  webview_flutter: ^4.13.0
+  flutter_inappwebview: ^6.1.5
+  share_plus: ^12.0.1
 
+dependency_overrides:
+  flutter_libphonenumber_ios: "^1.4.0"
+
+#  flutter_local_notifications: ^19.4.0
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  flutter_launcher_icons: ^0.14.3
 
   # The "flutter_lints" package below contains a set of recommended lints to
   # encourage good coding practices. The lint set provided by the package is
@@ -47,6 +89,16 @@ dev_dependencies:
   # rules and activating additional ones.
   flutter_lints: ^4.0.0
 
+flutter_icons:
+  image_path: "assets/images/png/app_logo.png"
+  android: true #"ic_launcher_round" # can specify file name here e.g. "ic_launcher"
+  adaptive_icon_background: "#203568"
+  adaptive_icon_foreground: "assets/images/png/app_logo_fg.png"
+  adaptive_icon_foreground_inset: 16
+  min_sdk_android: 21
+#  ios: true # can specify file name here e.g. "My-Launcher-Icon"
+#  remove_alpha_ios: true
+#  background_color_ios: "#E55501"
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
 
@@ -59,8 +111,10 @@ flutter:
   uses-material-design: true
 
   # To add assets to your application, add an assets section, like this:
-  # assets:
-  #   - images/a_dot_burr.jpeg
+  assets:
+    - .env
+    - assets/images/svg/
+    - assets/images/png/
   #   - images/a_dot_ham.jpeg
 
   # An image asset can refer to one or more resolution-specific "variants", see
@@ -74,12 +128,11 @@ flutter:
   # "family" key with the font family name, and a "fonts" key with a
   # list giving the asset and other descriptors for the font. For
   # example:
-  # fonts:
-  #   - family: Schyler
-  #     fonts:
-  #       - asset: fonts/Schyler-Regular.ttf
-  #       - asset: fonts/Schyler-Italic.ttf
-  #         style: italic
+  fonts:
+    - family: Heading
+      fonts:
+        - asset: assets/fonts/Heading-Regular.ttf
+  #        style: italic
   #   - family: Trajan Pro
   #     fonts:
   #       - asset: fonts/TrajanPro.ttf

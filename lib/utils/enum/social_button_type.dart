@@ -1,0 +1,1 @@
+enum SocialButtonType { google, apple }
